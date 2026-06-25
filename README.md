@@ -22,7 +22,7 @@ pip install -r requirements.txt
 
 1. Place your target PDF file (e.g., `th.th_delhi.25_06_2026.pdf`) inside the project root folder.
 2. Open your Jupyter interface and choose your local `venv1` folder as the active kernel.
-3. Execute **Cell 1** to process the PDF document, extract data text blocks, generate local vector index files, and check system connectivity.
+3. Execute **Cell 1** from the ipynb file **localRAG_2** to process the PDF document, extract data text blocks, generate local vector index files, and check system connectivity.
 4. Update the text string inside `user_question` in **Cell 2**, then run the cell to query the local AI model.
 "# manualLocalRag" 
 "# manualLocalRag" 
