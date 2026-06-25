@@ -291,7 +291,7 @@ print("======================================================")
 
 ---
 
-### 🔬 Part 5: Deep-Dive Line Explanations
+### 🔬 Part 3: Deep-Dive Line Explanations
 
 Here is a granular, professional breakdown explaining exactly how these runtime components function under the hood:
 
